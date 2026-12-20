@@ -5,9 +5,9 @@ description: Use for any screen, page, mail or mockup change on any platform.
 
 # Screen design
 
-A screen is done only when the user can see how the information fits together.
+A screen that makes the user build the picture is not done.
 
-1. **Show the model.** Draw the order, timing, causes and conflicts so users can see those relationships directly.
+1. **Show the model, never make the user build it.** Draw the order, timing, causes and conflicts so users can see those relationships directly.
 2. **Lead with visuals.** Give shape, position or colour the job of conveying meaning. Use text to label and explain.
 3. **Match the form to the data.** Put time on a timeline, comparisons side by side, steps in sequence and parts of a whole in a breakdown.
 4. **Use hierarchy to guide attention.** Give the screen one clear heading that identifies it. Emphasise what needs attention most, then show details and actions. Use one primary action.

@@ -38,10 +38,10 @@
     },
     "screen-design": {
       "source": "ThomasHendrickx/skills",
-      "ref": "v3.27.0",
+      "ref": "v3.27.1",
       "sourceType": "github",
       "skillPath": "skills/screen-design/SKILL.md",
-      "computedHash": "3c83e6c97ab6db99d2243bc62d77d4d2bd265d4f8ea655ef16cf8e46a37e1d04"
+      "computedHash": "b6f4b3c50d9c09c250c7bca45583dd1312c2cc288d7147ed2ec851c81405114a"
     },
     "software-development": {
       "source": "ThomasHendrickx/skills",
