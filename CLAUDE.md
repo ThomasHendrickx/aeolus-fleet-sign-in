@@ -36,6 +36,7 @@ If the docs do not answer a behaviour question, stop and ask. Never decide produ
 
 Load the matching skills from `.claude/skills/` (Codex: `.agents/skills/`) before the work they name. They are mandatory, not suggestions:
 
+- `screen-design`: any screen, page, mail or mockup change.
 - `software-development`: every code change.
 - `behaviour-driven-development` and `aeolus-fleet-sign-in`: every code change. Red, green, refactor from the approved scenarios.
 - `domain-modelling`: anything under `src/core` or `src/adapters`.
